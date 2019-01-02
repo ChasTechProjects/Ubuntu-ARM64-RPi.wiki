@@ -1,0 +1,1 @@
+Welcome to the Ubuntu-ARM64-RPi wiki! This wiki is about the Ubuntu desktop ARM64 port for the Raspberry Pi 3. This wiki was made because the Ubuntu desktop versions for the Pi 3 are not receiving any official support from Canonical, and they are not covered on the Raspberry Pi page on the Ubuntu Wiki. Therefore, support articles for the ARM64 desktop versions are found here.
