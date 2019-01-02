@@ -1,3 +1,5 @@
+linux-raspi2 is a kernel provided by Ubuntu that has been optimised for use on the Pi 2 and 3. Starting with Ubuntu 16.10, 64-bit versions of the linux-raspi2 kernel are available. The linux-raspi2 kernel is used in the Ubuntu desktop ARM64 images, as well as the Ubuntu Server images for the Pi 2 and 3.
+
 Ubuntu 18.04 (Bionic Beaver) has an old version of the linux-raspi2 kernel (4.15). This kernel is incompatible with the 3B+ and has not received any security updates since April 2018. However, Ubuntu 18.10 (Cosmic Cuttlefish) has a newer version of the linux-raspi2 kernel (4.18). This kernel can be downloaded and installed from Ubuntu 18.10's repositories.
 
 Download and install the latest kernel headers:
